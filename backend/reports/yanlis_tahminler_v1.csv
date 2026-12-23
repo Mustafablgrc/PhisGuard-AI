@@ -1,0 +1,9 @@
+﻿model,id,text,channel,scenario,label_id,tahmin,hata_turu
+Naive Bayes,oltanom-189518261755,"Merve cumatesi kahvaltiya bekliyoruz, gelirken simit alir misin?",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Naive Bayes,oltanom-75b9c053d087,"Trendyol: Cekilisimizde iPhone kazandiniz! Yalnizca 31,00 TL kargo ucretini odeyerek odulunuzu 48 saat icinde talep edin: trendyol-hizmet-truju2.vip/takip?no=7023984151",sms,odul_kampanya,1,0,Kaçırılan Dolandırıcılık (FN)
+Logistic Regression,oltanom-aeec09ad106f,PTT: Gönderiiz için teslimat kodu 408232. Kuryemize teslimat sırasında bu kodu söyleyiniz.,sms,kargo_bilgi,0,1,Yanlış Alarm (FP)
+Logistic Regression,oltanom-79d1b386b447,HepsiJET: Göndeiniz için teslimat kodu 577349. Kuryemize teslimat sırasında bu kodu söyleyiniz.,sms,kargo_bilgi,0,1,Yanlış Alarm (FP)
+Logistic Regression,oltanom-7c73330b2904,PTT: Gönderinz için teslimat kodu 995494. Kuryemize teslimat sırasında bu kodu söyleyiniz.,sms,kargo_bilgi,0,1,Yanlış Alarm (FP)
+Logistic Regression,oltanom-d5b571acad85,PTT: Göderiniz için teslimat kodu 015472. Kuryemize teslimat sırasında bu kodu söyleyiniz.,sms,kargo_bilgi,0,1,Yanlış Alarm (FP)
+Logistic Regression,oltanom-75b9c053d087,"Trendyol: Cekilisimizde iPhone kazandiniz! Yalnizca 31,00 TL kargo ucretini odeyerek odulunuzu 48 saat icinde talep edin: trendyol-hizmet-truju2.vip/takip?no=7023984151",sms,odul_kampanya,1,0,Kaçırılan Dolandırıcılık (FN)
+Linear SVM,oltanom-75b9c053d087,"Trendyol: Cekilisimizde iPhone kazandiniz! Yalnizca 31,00 TL kargo ucretini odeyerek odulunuzu 48 saat icinde talep edin: trendyol-hizmet-truju2.vip/takip?no=7023984151",sms,odul_kampanya,1,0,Kaçırılan Dolandırıcılık (FN)

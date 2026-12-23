@@ -1,0 +1,744 @@
+﻿model,id,text,channel,scenario,label_id,tahmin,hata_turu
+Linear SVM,oltanom-e72d57acd702,"Zeynep musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-984c29889668,VAKIFBANK: 2970 ile biten kartınızdan 09.08.2026 tarihinde 25.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0cb8d7e182de,YAPI KREDI: 2373 ile biten kartınızdan 27.12.2026 tarihinde 10.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7b81b4c5ce9f,Acil değil ama msait olunca dönüş yapar mısın? Bayram planını konuşalım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3fa408e4a610,İş Bankası: 8529 ile biten kartınızla 750 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-ed44140dafb6,Türk Telekom: İnternet pketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2b51d0727be9,"Konu: Yeni giriş bildirimi
+
+Merhaba Fatma,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihaza giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0de8aa95090b,"Konu: Yeni giris bildirimi
+
+Merhaba Fatma,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b5832bf627b9,"Konu: Yeni giris bildirimi
+
+Merhaba Merve,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseiz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-df783289f953,Turkcell: İnternet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e90c7bbd4395,Turk Telekom: Internet paketiniin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8a9107f60c38,"Emine musait olnca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b1e384578a62,"Son gün yarın, kayıt formunu doldurdun mu? Okuln sitesinden yapılıyormuş.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f46ce40acd5e,Turkcell: İntrnet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d8adcc791374,Acil degil ama musait olunca donus yapar misin? Bayram plnini konusalim.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8b533c8bc1f2,Garanti BBVA: 8536 ile biten kartınızdan 14.02.2026 tarihinde 15.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2a98379aa692,"Konu: Yeni giriş bildirimi
+
+Merhaba Zeynep,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamaaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-16eb1b987de7,"Konu: Yeni giriş bildirimi
+
+Merhaba Burak,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik böümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-6fd337797827,VakıfBank: 7496 ile biten kartınızdan 26.10.2026 tarihinde 750 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-edd98641b9ee,Yapı Kredi: 4003 ile biten kartınızdan 18.03.2026 tarihinde 15.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-fea2e65b0538,Hemen değil ama bugün içinde dosyayı gönderebilir misin? Yarın sunumda lazım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-350bbf8dc2d7,Turkcell: İntenet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-96c94a27fc84,Hemen değil ama bugün içinde dosyayı gönderebilir misin? Yarın sunmda lazım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-89f03b23d905,DenizBank: 3496 ile biten kartınıza 15.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-362ebdbead85,Hemen değil ama bugün içinde dosyayı gönerebilir misin? Yarın sunumda lazım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c61136cb5cf6,Is Bankasi: 7415 ile biten kartinizdan 06.02.2026 tarihinde 1.500 TL hacama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e07d0af2126b,Ziraat Bankası: 3641 ile biten kartınızla 2.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-5c5d72c031df,Ziraat Bankası: 1655 ile biten kartınızla 750 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-94eb0349aae3,DenizBank: 4057 ile biten kartinizdan 04.05.2026 tarihine 5.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-45956d402a99,"Esra müait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-094bab0d11ae,"Konu: Yeni giriş bildirimi
+
+Merhaba Mehmet,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Dğilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-081470422f24,AKBANK: 1335 ile biten kartınızdan 10.05.2026 tarihinde 7.500 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-cca446987b2b,"Konu: Yeni giriş bildirimi
+
+Merhaba Mustafa,
+Hesabınıza İstanbul, Türkiye knumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-79a54cac2f29,Akbank: 2464 ile biten kartınızla 10.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradn bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b1d8c28013fc,Vodafone: Internet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d6646a5b1cc9,"Konu: Yeni giriş bildirimi
+
+Merhaba Fatma,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-876fd9b8f5f9,Ziraat Bankasi: 3853 ile biten kartinidan 25.11.2026 tarihinde 10.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-aff06f00614b,Turkcell: Internet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-81bcf632fd0e,"Ali müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-fd91149a488b,"Konu: Yeni giriş bildirimi
+
+Merhaba Elif,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmaıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-1c1b8ae2f6c6,Turkcell: İnternet paketinizin %80'ini kullandınız. Ek paket almak için uygulaamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-124f48f4c333,TURKCELL: İternet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d04b8c280722,Akbank: 5583 ile biten kartınızdan 09.03.2026 tarihinde 5.000 TL harcama yapılmıştır. Bilinize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-88d846ee060e,"Konu: Yeni giriş bildirimi
+
+Merhaba Merve,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvelik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-35fd8530e822,"Konu: Yeni giris bildirimi
+
+Merhaba Ahmet,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhngi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-fe557712f825,"Konu: Yeni giris bildirimi
+
+Merhaba Burak,
+Hesabiniza Istanbul, Turiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f62b4a488781,"Konu: Yeni giriş bildirimi
+
+Merhaba Ali,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-29de341229e9,TÜRK TELEKOM: İnteret paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4a972a95f283,Acil değil ama müsait olnca dönüş yapar mısın? Bayram planını konuşalım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-760a51faca6c,"Konu: Yeni giriş bildirimi
+
+Merhaba Ayşe,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değlseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f0102ce281ea,VakıfBank: 7587 ile biten kartınızdan 14.07.2026 tarihinde 750 TL harcama yapılmıştır. Bilginie sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-6d652ef2f8e5,Acil degil ama musait olnca donus yapar misin? Bayram planini konusalim.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-cb9388a4da9e,DenizBank: 9243 ile biten kartınızla 750 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-54edcdb6516f,Halkbank: 2679 ile biten kartinzdan 01.10.2026 tarihinde 3.450 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3f1230565082,Enpara: 9869 ile biten kartınızla 750 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4d21adb8a10e,VAKIFBANK: 7405 ile biten kartınızla 10.000 TL işlem yapıldı. İşlem size ait değilse kartınıın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-5b354cab119c,İş Bankası: 9732 ile biten kartınızla 10.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2047f598cea5,Acil değil ama müsait olunca dönüş yapar mısın? Bayam planını konuşalım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-174b6101652d,"Ali müsat olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a8a65dc654b8,Vodafone: İnternet paktinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-bd9ce0f9fbc5,Yapı Kredi: 6461 ile biten karınızdan 10.02.2026 tarihinde 3.450 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-855c4165dcd2,Halkbank: 6118 ile biten kartınızdan 12.06.2026 tarihinde 15.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-26dc19a7b539,Yapi Kredi: 7609 ile biten kartinizdan 22.01.2026 tarihinde 4.800 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-29d5cb11c099,VODAFONE: Internet paketiniin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a5c388885c9e,"Konu: Yeni giriş bildirimi
+
+Merhaba Can,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9588a7e4b68d,Ziraat Bankası: 4114 ile biten kartınızla 4.800 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaraan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-683b5e91e837,"Konu: Yeni giriş bildirimi
+
+Merhaba Hüseyin,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-331dc72fe1ca,İŞ BANKASI: 7871 ile biten kartınızdan 21.01.2026 tarihinde 25.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-07f0072b33f6,"Can musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4bb17aa259a3,Yapı Kredi: 4947 ile biten kartınızdan 21.03.2026 tarihinde 750 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4ce6ee1bcb22,Turk Telekom: Internt paketinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-410ce095d86f,"Huseyin musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-ad7b21ff4bd1,"Konu: Yeni giriş bildirimi
+
+Merhaba Mustafa,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz hrhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-83284a170ace,"Mustafa müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b00147ee256f,Vodafone: İnternet paketinizin %80'ini kullandınız. Ek paket almak için uyglamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-45de79071261,"Konu: Yeni giriş bildirimi
+
+Merhaba Emine,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayalar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7afe106ad367,VakıfBank: 2348 ile biten kartınızdan 25.09.2026 tarihinde 3.450 TL harcma yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0d917a20a041,ZIRAT BANKASI: 2324 ile biten kartınızla 3.450 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e747c1eafed1,"Konu: Yeni giris bildirimi
+
+Merhaba Burak,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-deedd8a66302,DenizBank: 0502 ile biten kartinizdan 14.04.2026 tarihinde 2.500 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a408ac9fa38b,AKBANK: 0552 ile biten kartınızla 5.000 TL işlem yapıldı. İşlem size ait değilse karınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-26016834a8c9,GARANTI BBVA: 4662 ile biten kartınızdan 20.03.2026 tarihinde 25.000 TL hrcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9109c5a3c19c,Turk Telekom: Internet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulammizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d8121482137d,Enpara: 7353 ile biten kartinizdan 25.10.2026 tarihinde 750 TL harcama yapilmistir. Bilinize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-94b5fbcbe6e8,TÜRK TELEKOM: İnernet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d9b7b55a837b,"Konu: Yeni giris bildirimi
+
+Merhaba Mustafa,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-ff97d93db872,"Konu: Yeni giriş bildirimi
+
+Merhaba Fatma,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhngi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8be759a22408,QNB: 3385 ile biten kartınızla 15.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-1c0a2310e2d9,Enpara: 7713 ile biten kartinizla 750 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2f81e908494a,QNB: 8770 ile biten kartinizdan 07.10.2026 tarihinde 4.800 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-de8bf2d3b4e6,Yapı Kredi: 2888 ile biten kartınızla 750 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasndaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e4ecddcef0b3,DenizBank: 0011 ile biten kartinizla 750 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2f9b1110290b,"Emine müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b0b8194b02ef,Vodafone: İnternet paketinizin %80'ini kullandınız. Ek paket almak için uygulmamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4a6c3cf40180,"Elif müsat olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-17626ef10ca7,"Emre musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-064689d521ea,Ziraat Bankası: 2423 ile biten kartınızdan 09.04.2026 tarihide 2.500 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-37bad0b4760f,Akbank: 7550 ile biten kartinizla 1.250 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-22b42728599e,"Konu: Yeni giriş bildirimi
+
+Merhaba Burak,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhngi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-325fde641f73,"Konu: Yeni giriş bildirimi
+
+Merhaba Fatma,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uyulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0b24ef7956f7,"Konu: Yeni giriş bildirimi
+
+Merhaba Fatma,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenzi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-43d5e8822d33,"KONU: Yeni giriş bildirimi
+
+Merhaba Elif,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseiz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a092f1ff3f8e,Vodafone: Internet paktinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3925b49fa9ab,Turk Telekom: Intenet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7aab5a79c112,İş Bankası: 3342 ile biten kartınızla 2.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkaındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-15cefc2dbd3f,Turk Telekom: Iternet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-595920f225b4,Hemen değil ama bugün iinde dosyayı gönderebilir misin? Yarın sunumda lazım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2e2fe988f883,"Burak musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b3434bfe19ba,"Konu: Yeni giriş bildirimi
+
+Merhaba Esra,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uyglamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-11718100cc13,VakıfBank: 0899 ile biten kartınızla 12.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasıdaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-ef3e2fca295a,"Mehmet musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-df9a2d28d3c6,"Burak müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-147ab8f9bba3,Yapi Kredi: 3063 ile biten kartinizdan 24.05.2026 tarihinde 25.000 TL harcaa yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3fbfeaf97d85,Turkcell: Internet paketinizn %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a2d9cb712d71,QNB: 6625 ile biten kartınızdan 22.11.2026 tarihinde 5.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-eb8497d6f959,IS BANKASI: 8208 ile biten kartinizla 10.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8d552eb5b5f3,Halkbank: 1458 ile biten kartinizdan 09.10.2026 tarihinde 12.500 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f3f46b9f3e70,VakifBank: 9582 ile biten kartinizdan 03.04.2026 tarihinde 4.800 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0a7726ea2dcc,Halkbank: 9945 ile biten kartınızla 25.000 TL işlem yapıldı. İşlem size ait değise kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7e0c233ddc13,DenizBank: 3046 ile biten kartınızdan 10.07.2026 tarihide 1.250 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d069e468753a,Hemen degil ama bugun icinde dosyayi gonderebilir misin? Yarin sunumda lazim.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-da238fc209bf,Enpara: 7359 ile biten kartınızdan 08.04.2026 tarihinde 25.000 TL harcama yapılmıştır. Bilginie sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d4e842db1685,Acil değil ama müsait ounca dönüş yapar mısın? Bayram planını konuşalım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b71d340c45bf,"Konu: Yeni giriş bildirimi
+
+Merhaba Burak,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-965f994c41c0,VakıfBank: 3739 ile biten kartınızla 750 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-863170478de4,Ziraat Bankası: 8421 ile biten kartınızla 25.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e70444bdd3ab,Enpara: 5254 ile biten kartinizdan 09.10.2026 tarihinde 1.500 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-da72d75add58,Vodafone: Internet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulmamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-dfbe15278069,Yapi Kredi: 2645 ile biten katinizdan 28.04.2026 tarihinde 1.500 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4bd60003a827,İŞ BANKASI: 3557 ile biten kartınızdan 20.10.2026 tarihinde 1.500 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e9763a668add,"Ayse musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-32759a212448,QNB: 4122 ile biten kartınızla 750 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-22d0bed3cb30,"Ali musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-efa804f7258a,Turkcell: Interet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-450b19e96b8f,"Konu: Yeni giriş bildirimi
+
+Merhaba Mehmet,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değlseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a2afd41155fb,"Son gun yarin, kayit formunu doldurdun mu? Oklun sitesinden yapiliyormus.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d6a471d7212c,Ziraat Bankası: 4993 ile biten kartınızla 1.500 TL işlem yapıldı. İşlem size ait değlse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2c56bae6032c,İş Bankası: 1363 ile biten kartınızla 3.450 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-5a5cce7439db,ZIRAAT BANKASI: 9775 ile biten kartınızla 25.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-53ced1755924,Hemen degil ama bugun icinde dosyai gonderebilir misin? Yarin sunumda lazim.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-73d80f0269e7,Turkcell: Internet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulamamii kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e37b5564cb6c,Ziraat Bankası: 8700 ile biten kartınızla 12.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-14b69e6e9b91,QNB: 5623 ile biten kartınızla 5.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a7ef8423b7bc,"Konu: Yeni giriş bildirimi
+
+Merhaba Esra,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayrlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9c008c3770d7,"Konu: Yeni giris bildirimi
+
+Merhaba Ayse,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem ypmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-ca06babfb73c,"KONU: Yeni giris bildirimi
+
+Merhaba Ahmet,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-11a87d081c84,Halkbank: 9915 ile biten kartinizla 750 TL islem yapildi. Islem size ait degile kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-ad9719189644,QNB: 5506 ile biten kartinizdan 10.06.2026 tarihinde 10.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4283f2b864fa,"Hüseyin müsait oluna arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8056c129b5f6,"KONU: Yeni giris bildirimi
+
+Merhaba Ali,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-78c922967d38,Halkbank: 2527 ile biten kartınızdan 02.09.2026 taihinde 5.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-17de9b7bcec1,AKBANK: 5218 ile biten kartinizdan 17.10.2026 tarihinde 1.500 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9533e39c70da,Vodafone: Internet paketnizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7aa20ee1acfb,"Son gun yarin, kayit formunu doldurdun mu? Okuun sitesinden yapiliyormus.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-186b2a7e9f77,"Emre müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-bcfa3fdcb5fb,DenizBank: 2512 ile biten kartinidan 06.11.2026 tarihinde 25.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b8ac73df7536,"Konu: Yeni giris bildirimi
+
+Merhaba Ali,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yamaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-72d073ae923c,Ziraat Bankası: 0535 ile biten kartınızla 7.500 TL işlem yapıldı. İşlem size ait değilse kartnızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2116202e69cc,Akbank: 3664 ile biten kartınızla 750 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-ad53211a442f,DenizBank: 2379 ile biten kartınızdan 14.01.2026 tarihinde 750 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9b946b54b17e,Is Bankasi: 1340 ile biten kartinizdan 03.06.2026 tarihinde 25.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c2ff4adc1f3f,Is Bankasi: 4814 ile biten kartiizdan 15.08.2026 tarihinde 25.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0945e48a183a,ENPARA: 2431 ile biten kartınızla 5.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkaındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-15f04fd6c0dc,"Esra müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-084a8e15ee1e,"Elif müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3de0ffc0ace1,"Esra musait oluna arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-50ffcb9a2315,"Konu: Yeni giriş bildirimi
+
+Merhaba Merve,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-768751552e1e,"Konu: Yeni giriş bildirimi
+
+Merhaba Can,
+Hesabınıza İstanbul, Türkiye konumundn yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-99f9becfcd48,Garanti BBVA: 8456 ile biten kartınızla 1.250 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b4ab5fd2b6c2,Ziraat Bankasi: 3522 ile biten kartinila 10.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e09cdc8476ef,Turkcell: Intrnet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b474a5cd32fe,"Konu: Yeni giriş bildirimi
+
+Merhaba Mustafa,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d448f44770d7,Vodafone: İnternet paketinizin %80'ini kullandınız. Ek paket almak için ugulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-cac8767bec49,Yapi Kredi: 4001 ile biten kartinizla 4.800 TL islem yapildi. Islem size ait degise kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d1a9091e05f4,İş Bankası: 9477 ile biten kartınızdan 20.11.2026 tarihinde 7.500 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3ce2a0177ecb,DenizBank: 0170 ile biten kartinizla 3.450 TL islem yapildi. Islem size ait degilse kartinizin akasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3795cc507ae3,"Konu: Yeni giris bildirimi
+
+Merhaba Selin,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseiz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-33d42008b442,İş Bankası: 1167 ile biten kartınızdan 20.05.2026 taihinde 7.500 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-23f10e0b0c8b,VakıfBank: 7501 ile biten kartınızdan 09.11.2026 tarihinde 3.450 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7eb84f52029d,YAPI KREDI: 2187 ile biten kartınızla 750 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-95aa0d69b654,"Konu: Yeni giriş bildirimi
+
+Merhaba Ayşe,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseiz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-ae942b75a821,"Can müsat olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-35c2cfa17631,VakifBank: 3909 ile biten kartinizla 750 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-32b38b86b6e1,QNB: 7022 ile biten kartınızdan 07.05.2026 tarihinde 10.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-88e8fb83dc1f,Acil değil ama müait olunca dönüş yapar mısın? Bayram planını konuşalım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4770fad86019,Enpara: 2251 ile biten kartınızla 1.250 TL işlem yapıldı. İşlem size ait değilse kartınızın akasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-eecab3bae033,DenizBank: 1189 ile biten kartinizla 5.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-280d2a37ebc6,VakıfBank: 4462 ile biten kartınızla 4.800 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3ac979ffcc93,"Ayşe müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9acf0c99ab00,"KONU: Yeni giriş bildirimi
+
+Merhaba Emre,
+Hesabınıza İstanbul, Türkiye konumudan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2b63a109c3fa,Ziraat Bankası: 6577 ile biten kartınıdan 01.04.2026 tarihinde 25.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f4a4bdd1317e,Enpara: 3716 ile biten kartınızdan 07.12.2026 tarihinde 4.800 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-93629e6c5df7,Akbank: 6975 ile biten kartnızdan 24.10.2026 tarihinde 10.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-63c49cea0687,"Konu: Yeni giris bildirimi
+
+Merhaba Emine,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8c0c823cd35b,Garanti BBVA: 0725 ile biten kartınızla 12.500 TL işlem yapıldı. İşlem size ait değilse katınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b3c32c1e6a18,Akbank: 2244 ile biten kartinizla 15.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-bd292b143632,"Konu: Yeni giris bildirimi
+
+Merhaba Burak,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayalar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b3b956261fb8,Garanti BBVA: 7780 ile biten kartınızdan 02.12.2026 tarihinde 1.500 TL harcama yapılmıştır. Bilinize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-5c168b4042d6,Enpara: 6207 ile biten kartınızdan 13.01.2026 tarihinde 15.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-29a9d6480a06,ZIRAAT BANKASI: 9380 ile biten kartınızdan 20.10.2026 tarihinde 15.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d6b8db08263e,Yapi Kredi: 7915 ile biten kartinizdan 14.10.2026 tarihinde 750 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4f9a44cc0933,YAPI KREDI: 5443 ile biten kartınızdan 11.03.2026 tarihinde 7.500 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-998f48f06f30,"KONU: Yeni giris bildirimi
+
+Merhaba Ayse,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir chazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c1a2ddb7fe93,QNB: 4808 ile biten kartinizdan 16.05.2026 tarihinde 750 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a652582e372f,Türk Telekom: İnternet paketinzin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-cfda18112108,"Konu: Yeni giriş bildirimi
+
+Merhaba Zeynep,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseiz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d2932d284c07,Hemen degil ama bugun icinde doyayi gonderebilir misin? Yarin sunumda lazim.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e83a68fe4018,Garanti BBVA: 3661 ile biten kartınızdan 25.10.2026 tarihinde 750 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c88b4788d135,Türk Telekom: İnternet paketinizin %80'ini kullandınız. Ek paket almak için uyglamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3d516bebceb6,Türk Telekom: İnternet paketiizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b020a524018d,Halkbank: 6321 ile biten kartinizdan 15.08.2026 tarihinde 1.250 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4e99488f3ab7,"Can müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2efff61dbea1,Yapı Kredi: 0591 ile biten kartınızdan 15.06.2026 tarihinde 12.500 TL harcama yapılmıştır. Bilinize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f61f269fd433,"Konu: Yeni giriş bildirimi
+
+Merhaba Ayşe,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-fafda3c0a9df,Enpara: 7988 ile biten kartınızla 3.450 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3ea240d1067b,DenizBank: 5641 ile biten kartınızdan 22.12.2026 tarihinde 1.500 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a3a7494ef540,"Mehmet müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c9d294bf8b39,"Konu: Yeni giris bildirimi
+
+Merhaba Ahmet,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihaza giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-1f5e8569c41c,"Konu: Yeni giriş bildirimi
+
+Merhaba Zeynep,
+Hesabınıza İstanbul, Trkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-6c561387f1d2,"Ahmet müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a0bedc8a414b,"Konu: Yeni giriş bildirimi
+
+Merhaba Emre,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uyglamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e7f1cf773e32,Acil değil ama müsit olunca dönüş yapar mısın? Bayram planını konuşalım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-88cfacfc7b20,Halkbank: 5305 ile biten kartınızla 15.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arksındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a5d31a7ec134,"Konu: Yeni giris bildirimi
+
+Merhaba Zeynep,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-327638d42b36,DenizBank: 9603 ile biten kartinizla 7.500 TL islem yapildi. Islem size ait degilse kartinizin arkaindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f313d73d4c4c,VakıfBank: 6275 ile biten kartınızla 3.450 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki nmaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-cf668e9ffbaa,"Konu: Yeni giriş bildirimi
+
+Merhaba Fatma,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizsniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a7cf8854d91d,Enpara: 0628 ile biten kartınızla 12.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d0c99ea6538b,Halkbank: 8874 ile biten kartınızla 3.450 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0c17b2c51da8,Hemen değil ama bugün içinde dosyayı gönderbilir misin? Yarın sunumda lazım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0b1bdcad53a7,"Konu: Yeni giriş bildirimi
+
+Merhaba Burak,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-370a6fa66dee,İş Bankası: 3576 ile biten kartınızdan 05.04.2026 tarihinde 25.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-40381b8b31ec,"Merve musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-63ed261491f3,"Konu: Yeni giris bildirimi
+
+Merhaba Mehmet,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayrlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-289aafc83321,Vodafone: İnternet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c1c9c212f637,Acil degil ama musat olunca donus yapar misin? Bayram planini konusalim.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b76cacda1ce8,Yapı Kredi: 8483 ile biten kartınızla 12.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d423e305fb1c,"Konu: Yeni giriş bildirimi
+
+Merhaba Hüseyin,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenii değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2f1670ebabfd,Garanti BBVA: 2772 ile biten kartınızla 750 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0312f72a3f47,"KONU: Yeni giris bildirimi
+
+Merhaba Huseyin,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f46be8beddd2,Türk Telekom: İntrnet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f29ed2a55e91,"Zeynep müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a6785d79190d,Halkbank: 8653 ile biten kartınızdan 02.09.2026 tarihinde 750 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-eccbdcce39cc,Is Bankasi: 0278 ile biten kartinizla 1.500 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9bac5032cb95,VAKIFBANK: 4666 ile biten kartınızdan 08.07.2026 tarihinde 7.500 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-36d957eba4e3,"Konu: Yeni giriş bildirimi
+
+Merhaba Can,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Deilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3e1d779202bb,Hemen değil ama bugün içinde doyayı gönderebilir misin? Yarın sunumda lazım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9fb579717868,ENPARA: 9194 ile biten kartinizdan 01.06.2026 tarihinde 25.000 TL harcama yapilmistir. Bilgiize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-44310ebaa5bf,"Konu: Yeni giriş bildirimi
+
+Merhaba Selin,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-eec345dc9033,Turkcell: Internet pketinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-61536c1003a6,Vodafone: Internet paetinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c5fe93fd098b,"Konu: Yeni giris bildirimi
+
+Merhaba Burak,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizsniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a21d5d755efa,"Konu: Yeni giriş bildirimi
+
+Merhaba Ahmet,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-45721ea56cc5,Vodafone: İnternet paketinizin %80'ini kullandınız. Ek paket almak için uygulaamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-1e2f9e34e107,"Fatma müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-35d2dcb2a0d9,"Son gün yarın, kayıt formunu doldurdun mu? Okulun sitesinden yapılıyormuş.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-fc8ac8f98b22,Turkcell: Internet paketinizin %80'ini kullandiniz. Ek paket almak icin uyulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c9f15676a271,"KONU: Yeni giris bildirimi
+
+Merhaba Merve,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9cb6d78e8e33,Yapı Kredi: 6110 ile biten kartınızdan 06.09.2026 tarihide 15.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9228dc9a14b3,"Selin musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-804bc825d983,Halkbank: 8385 ile biten kartınızla 2.500 TL işlem yapıldı. İşlem size ait değise kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8a7988e5b013,Yapı Kredi: 9408 ile biten kartınızla 7.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f749c349a710,DenizBank: 9771 ile biten kartınızdan 22.08.2026 tarihinde 25.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-397ff544498f,"Konu: Yeni giriş bildirimi
+
+Merhaba Mehmet,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b24372b22490,Yapı Kredi: 4885 ile biten kartınızdan 26.08.2026 tarihnde 1.250 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2b5ce7bd9d0c,Halkbank: 4821 ile biten kartinizla 15.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4084f69507e5,"Konu: Yeni giris bildirimi
+
+Merhaba Selin,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihzla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-575e02f7f525,"Emine müsat olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-154b1f65f316,İŞ BANKASI: 7417 ile biten kartınızla 2.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-1271c8de23a6,Turk Telekom: Internet paketnizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-fc8669dcc580,Ziraat Bankasi: 1889 ile biten kartinizla 12.500 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-33f07aa4c363,Garanti BBVA: 1889 ile biten kartinizla 1.250 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numardan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-35642c8aa79d,"Konu: Yeni giriş bildirimi
+
+Merhaba Elif,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-941f70440922,VakıfBank: 5586 ile biten kartınızla 10.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4a574ab15880,"Konu: Yeni giris bildirimi
+
+Merhaba Zeynep,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-937218e2b016,DenizBank: 4124 ile biten katinizla 5.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-6a27e29e105b,Ziraat Bankasi: 7261 ile biten kartinizdan 22.08.2026 tarihinde 15.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9cf9867e547b,Yapi Kredi: 2883 ile biten kartinizdn 07.02.2026 tarihinde 15.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-97b00b78fe77,ZIRAAT BANKASI: 5499 ile biten kartinizla 750 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d743544a5f6d,QNB: 9802 ile biten kartınızla 3.450 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-bcf147ed6ab6,Enpara: 0448 ile biten kartinizdan 01.04.2026 tarihinde 25.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-be52e9dd5c8a,Garanti BBVA: 3101 ile biten kartinizla 12.500 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-bf98dc7daaf5,Turkcell: İnternet paketnizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-35ffaeba9f7f,Garanti BBVA: 3069 ile biten kartinizdan 23.10.2026 tarihinde 25.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3be3ea212b5f,QNB: 2933 ile biten kartınızdan 13.08.2026 tarihinde 750 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-70ce3ffe6fa2,Turk Telekom: Interet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f26d719a95c6,Vodafone: İntrnet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2b526a30f76a,ZIRAAT BANKASI: 1332 ile biten kartınızla 1.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-802b47cb2f28,Turkcell: İnternet paketiizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b6e51e4346bb,QNB: 0522 ile biten kartinizla 750 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-93ff00ff3aca,VakifBank: 4810 ile biten kartinizdan 16.02.2026 tarihinde 12.500 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-479e74a378cc,Yapi Kredi: 4014 ile biten kartinizla 1.500 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-902bf11ffcda,Acil degil ama musait oluca donus yapar misin? Bayram planini konusalim.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-90e86a019cfd,Enpara: 3196 ile biten kartinizla 5.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradn bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8f7a9b6dd976,AKBANK: 4926 ile biten kartinizla 7.500 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaadan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-de1fee9a69e6,"Fatma musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7286dcb09ac1,Hemen değil ama bugün içinde dosyayı gönderebilir misin? Yarın suumda lazım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7f37fa5fdbba,Enpara: 0949 ile biten kartinizla 15.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c8ee42121128,"Konu: Yeni giriş bildirimi
+
+Merhaba Merve,
+Hesabınıza İstanbul, Türkye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3a6d0069c298,Akbank: 2706 ile biten kartınızdan 20.12.2026 tarihinde 10.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-387821efab37,Is Bankasi: 4083 ile biten kartinizla 750 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a6bae695a45c,Ziraat Bankası: 0128 ile biten kartınızdan 19.06.2026 tarihinde 12.500 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-33726f5b6ddb,Is Bankasi: 9054 ile biten kartinizdan 23.03.2026 tarihinde 5.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e35e286a4491,"Mustafa musait ounca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a0fccee25c17,"Konu: Yeni giris bildirimi
+
+Merhaba Esra,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik boumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-5d8d4971be46,QNB: 0560 ile biten kartınızla 1.250 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasıdaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-316e1bfb9ba3,"Konu: Yeni giriş bildirimi
+
+Merhaba Emre,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhani bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-11eac4424fb3,VakıfBank: 2869 ile biten kartınızdan 06.04.2026 tarihinde 12.500 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-527c54fa6d68,DenizBank: 1102 ile biten kartınızla 7.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasıdaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c4fa46aa04d3,Turkcell: İnternt paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4629fcb6f4f6,Halkbank: 5507 ile biten kartinzla 1.500 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-124c181a188f,VakıfBank: 5687 ile biten katınızla 15.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-46e8ba76a33f,Akbank: 2281 ile biten kartinizdan 25.09.2026 tarihine 1.250 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-39a36a0a18dc,Turkcell: İnternet paketinizin %80'ini kullandınız. Ek paket almak için uygulamaızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-73617bd9724a,"Burak musat olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7115bff3b17b,Enpara: 3790 ile biten kartınızdan 01.05.2026 tarihinde 750 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-084bda5b8472,"Konu: Yeni giriş bildirimi
+
+Merhaba Mehmet,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2919322bc574,Yapı Kredi: 1066 ile biten kartınızdan 02.12.2026 tarihinde 4.800 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2515bddb0d5e,"Konu: Yeni giris bildirimi
+
+Merhaba Emine,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz hehangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-00fe7611af92,Garanti BBVA: 6813 ile biten kartinizdan 09.12.2026 tarihinde 750 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8c598d6a20bc,Acil degil ama musait olunca donus yapar misin? Bayram planini konusalim.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-29defaf21439,Turkcell: İnternet paketinizin %80'ini kullandınız. Ek paket almak için uyglamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-04445174dcce,"Son gun yarin, kayit formunu doldurdun mu? Okulun sitesinden yapiliyormus.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7c866fad90fa,QNB: 5629 ile biten kartinizla 3.450 TL islem yapildi. Islem size ait degilse kartiizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0fa712a4c340,"Konu: Yeni giriş bildirimi
+
+Merhaba Ayşe,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Gvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-6020d5920dbd,"Konu: Yeni giris bildirimi
+
+Merhaba Esra,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-cb60f5aff0eb,Enpara: 4105 ile biten kartınızan 11.09.2026 tarihinde 10.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-98a75b73ee80,ZIRAAT BANKASI: 4696 ile biten kartınızla 12.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasndaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-bf499096730c,Acil değil ama müsait olunca dönüş yapar mısın? Byram planını konuşalım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9c50c82c0d51,Garanti BBVA: 8175 ile biten kartinizdan 17.01.2026 tarihinde 1.500 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-41e293b38e86,"Konu: Yeni giriş bildirimi
+
+Merhaba Emre,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizsniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-659b737af087,Halkbank: 9497 ile biten kartınızdan 03.09.2026 tarihinde 12.500 TL harcma yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7c7505065ba3,"Selin müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f673436d6c95,QNB: 4342 ile biten kartınızdan 15.02.2026 tarihinde 2.500 TL hrcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4f65723664c5,"KONU: Yeni giriş bildirimi
+
+Merhaba Emine,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadai Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-53abc0654760,VakıfBank: 5869 ile biten kartınızdan 02.08.2026 tarihinde 25.000 TL harcama yapılmıştır. Biginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9a7cdf5c71ea,"Son gün yarın, kayıt formunu dldurdun mu? Okulun sitesinden yapılıyormuş.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a6c2ddd18466,Ziraat Bankasi: 7422 ile biten kartinizla 3.450 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e8f4085e1882,Garanti BBVA: 0524 ile biten kartinizla 5.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8de9de41547e,VakifBank: 4277 ile biten kartinizla 5.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-fa87aa886703,Akbank: 7636 ile biten kartinizdan 05.12.2026 tarihinde 15.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b3ae41424c67,DenizBank: 2374 ile biten kartinizdan 16.11.2026 tarihinde 4.800 TL harcama yapilmistir. Blginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9fda282a69a6,"Son gun yarin, kayit formunu doldurdun mu? Okulun sitsinden yapiliyormus.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-fc98bfd21ce5,ZIRAAT BANKASI: 6877 ile biten kartınızdan 10.02.2026 tarihinde 750 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-650e8d589fbc,ZIRAAT BANKASI: 4120 ile biten kartınızdan 09.08.2026 tarihinde 5.000 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-603792f68772,Turkcell: Internet paketnizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-23e5e1e9fccc,Garanti BBVA: 3524 ile biten kartınızla 10.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-208b924916b5,Türk Telekom: İnternet paktinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-6585d338466e,VakifBank: 5402 ile biten kartinizla 15.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-fd349ee463d8,VakifBank: 8314 ile biten kartinizla 3.450 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaadan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-25a3bde6b3e0,VakifBank: 0169 ile biten kartinizdan 06.07.2026 tarihinde 750 TL harcaa yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-36d1df8d0429,Garanti BBVA: 2032 ile biten kartınızdan 19.03.2026 tarihinde 2.500 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3af0a0cc5b25,YAPI KREDI: 1144 ile biten kartınızla 10.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-19e6e7b5db76,Yapı Kredi: 2097 ile biten kartınıza 10.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-ed9f3fb6b23c,Akbank: 3546 ile biten kartinidan 03.12.2026 tarihinde 750 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-6572bef5b5be,VODAFONE: İternet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-eabb15f97dc6,Acil değil ama müsait olunca dönüş yapar mısın? Bayram planıı konuşalım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7981131743c4,HALKBANK: 5249 ile biten kartınızdan 04.11.2026 tarihinde 1.250 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-5340d4846fd6,Halkbank: 6592 ile biten kartinizdan 21.08.2026 tarihinde 750 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2c5822e48ba6,"Elif müsait olnca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-816ee275d97a,DENIZBANK: 5176 ile biten kartınızla 25.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-68966e19a224,DenizBank: 5437 ile biten kartınızdan 03.06.2026 tarihinde 12.500 TL harcama yapılmıştır. Bilgiize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-06e21be42163,"Esra musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a5f898edcb40,Hemen degil ama bugun icine dosyayi gonderebilir misin? Yarin sunumda lazim.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e9926f53113e,"Konu: Yeni giriş bildirimi
+
+Merhaba Esra,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Deilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e3fcbb158a47,Hemen degil ama bugun icinde dosyyi gonderebilir misin? Yarin sunumda lazim.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-11b061b22466,QNB: 2477 ile biten kartinizla 12.500 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaadan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f242e7b7d2ec,"Son gün yarın, kayıt formunu doldurdn mu? Okulun sitesinden yapılıyormuş.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c570bde10989,"Konu: Yeni giriş bildirimi
+
+Merhaba Ahmet,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz hehangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a2096b6eb0aa,"Merve müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-181d2fe51d8d,"Konu: Yeni giriş bildirimi
+
+Merhaba Zeynep,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9d8d8925ceba,Yapi Kredi: 2090 ile biten kartinidan 07.02.2026 tarihinde 1.500 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-ff594278230a,"Konu: Yeni giris bildirimi
+
+Merhaba Esra,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvelik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2d60387f2dd9,"Mustafa musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a4916c754465,Acil değil ama müsait olunca dönüş yapar mısın? Bayram plnını konuşalım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0d6cc8e6c185,Hemen değil ama bugün içinde dosyaı gönderebilir misin? Yarın sunumda lazım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0086fca791a9,QNB: 1530 ile biten kartınızla 2.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkaındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8b84ff3eb390,"Konu: Yeni giriş bildirimi
+
+Merhaba Fatma,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-18d1af740f93,"Konu: Yeni giriş bildirimi
+
+Merhaba Esra,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünen şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-03adf9746bd9,Is Bankasi: 7327 ile biten kartinizdan 25.10.2026 tarihinde 750 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-69c0318a7c51,Yapi Kredi: 1113 ile biten kartinizla 750 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-07b2f957c812,Yapi Kredi: 4540 ile biten kartinizdan 14.02.2026 tarihinde 12.500 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-bfa414a63dc8,DenizBank: 1055 ile biten kartınızla 2.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-508f079ac8a4,Turk Telekom: Internet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulmamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-987a272bca2d,Vodafone: Internet paketiizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d9e0e8790324,QNB: 0100 ile biten kartınızla 1.250 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-33b596bebc47,Hemen degil ama bugun icinde dosayi gonderebilir misin? Yarin sunumda lazim.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-976274c42cb8,DenizBank: 2068 ile biten kartinizla 25.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindai numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a8d8a024ef46,Ziraat Bankasi: 5655 ile biten kartinizdan 10.06.2026 tarihinde 750 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-42c59027a154,TURK TELEKOM: Internet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2a55fa20131e,"Mutafa müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e8284f5e0214,Ziraat Bankası: 4616 ile biten kartınızdan 18.08.2026 tarihinde 7.500 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b58a2555aa02,Halkbank: 3331 ile biten kartinizla 2.500 TL islem yapildi. Islem size ait degilse kartinizin arkasidaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-10bfe95b0868,Acil değil ama müsat olunca dönüş yapar mısın? Bayram planını konuşalım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7e5cc7176947,DenizBank: 4525 ile biten kartinizdan 20.08.2026 tarihinde 12.500 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a20b714f3dc4,Yapı Kredi: 6048 ile biten kartınızla 750 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-fe9f9c636203,"Konu: Yeni giris bildirimi
+
+Merhaba Zeynep,
+Hesabiniza Istanbul, Trkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-124c9a1e5c69,Akbank: 4248 ile biten kartinizdan 28.02.2026 tarihinde 750 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a708644e016e,Garanti BBVA: 5629 ile biten kartınızla 7.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasınaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-971ff1fe1523,Türk Telekom: İternet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-caf5653264d6,TURKCELL: Internet pakeinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e04d27c7ab00,Yapi Kredi: 5478 ile biten kartinizla 15.000 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0221927beffc,Acil değil ama müsait olunca dönüş yapar mısın? Bayram planını konuşalım.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-1d53fca13a26,QNB: 3106 ile biten kartinizdn 24.07.2026 tarihinde 15.000 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8114e0084b15,"Konu: Yeni giris bildirimi
+
+Merhaba Merve,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumuden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-70238971733b,"KONU: Yeni giris bildirimi
+
+Merhaba Elif,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-051fa6152cf1,Halkbank: 6303 ile biten kartinizla 7.500 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-aa3902645e40,Türk Telekom: İnternet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-ebd7f6aad04d,Vodafone: Interet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulamamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2a5391397807,QNB: 2244 ile biten kartınıdan 17.03.2026 tarihinde 3.450 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-9d070476e12d,"Can müsait oluca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-03fa93da57ee,"Konu: Yeni giriş bildirimi
+
+Merhaba Esra,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-902bc071a81e,"Konu: Yeni giriş bildirimi
+
+Merhaba Mustafa,
+Hesabınıza İstanbul, Türkiye konmundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-079e9b6127a0,Acil degil ama musait olunca donus yapar misin? Byram planini konusalim.,whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-29ce684ea424,İş Bankası: 4929 ile biten kartınızdan 18.10.2026 tarihinde 750 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c21e6b956303,Halkbank: 3631 ile biten kartınızla 15.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-802d147fbc2f,Enpara: 0842 ile biten kartınızla 4.800 TL işlem yapıldı. İşlem size ait dğilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-bf82eb144fc5,QNB: 2894 ile biten kartınızla 10.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasıdaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c08132ceb1b7,Turkcell: İnternet paketiniin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7b263aef8f17,"Konu: Yeni giris bildirimi
+
+Merhaba Mehmet,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhngi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b50605d46b6e,DenizBank: 9038 ile biten kartinizdan 18.12.2026 tarihinde 750 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2450fad405dd,"KONU: Yeni giris bildirimi
+
+Merhaba Selin,
+Hesabiniza Istanbul, Turkiye konmundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f18449e3a125,VakifBank: 6369 ile biten kartinizdan 08.05.2026 tarihinde 750 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-808071f82452,"Konu: Yeni giris bildirimi
+
+Merhaba Ayse,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-4d1460e4239c,"Konu: Yeni giriş bildirimi
+
+Merhaba Merve,
+Hesabınıza İstanbul, Türkiye konuundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e1bfe51fe1da,Akbank: 9815 ile biten kartinizla 750 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2584d06c02d0,"Konu: Yeni giris bildirimi
+
+Merhaba Mehmet,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2c241156f44b,Enpara: 4368 ile biten kartınızla 3.450 TL işlem yapıldı. İşlem size ait değilse kartınızın arksındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-ef9846c8fa79,Yapı Kredi: 2258 ile biten kartınızla 1.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaraan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-72d38e476f1e,Vodafone: İnternet pketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-92786d98caa0,"Son gun yarin, kayit frmunu doldurdun mu? Okulun sitesinden yapiliyormus.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a495ee519499,Yapi Kredi: 5486 ile biten kartiizdan 25.11.2026 tarihinde 750 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-008797c1b1c1,"Konu: Yeni giris bildirimi
+
+Merhaba Ayse,
+Hesabiniza Istanbul, Turkiye konumudan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-349af1207039,"Konu: Yeni giris bildirimi
+
+Merhaba Emre,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-42f9218f0601,QNB: 1167 ile biten kartinizla 7.500 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a039aa063963,"KONU: Yeni giriş bildirimi
+
+Merhaba Zeynep,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir ciazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f8b9ea0dbd66,DenizBank: 3978 ile biten kartinizla 12.500 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-25f66581bab8,Türk Telekom: İnternet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamzı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-d6bb9bffd115,Türk Telekom: İntenet paketinizin %80'ini kullandınız. Ek paket almak için uygulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c96666806fcb,"Hüseyin müsait olunca arar mısın, tatil için otel bakıyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-1242a4dc3b7f,"Elif musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-662140bad896,"Konu: Yeni giriş bildirimi
+
+Merhaba Emre,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-7f4394b3bf2e,Akbank: 5435 ile biten kartınızla 15.000 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-a71e80ba7b82,"KONU: Yeni giris bildirimi
+
+Merhaba Can,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3242891f449b,"Emine musait olunca arar misin, tatil icin otel bakiyorum.",whatsapp,kisisel,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-6428396e2f8b,Ziraat Bankasi: 6611 ile biten kartinizdan 12.05.2026 tarihinde 1.500 TL harcama yapilmistir. Bilginize sunariz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-88e2ab835933,İş Bankası: 6859 ile biten karınızdan 25.05.2026 tarihinde 750 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-f41949a954b3,"Konu: Yeni giris bildirimi
+
+Merhaba Selin,
+Hesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > Guvenlik bolumunden sifrenizi degistirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-2123f257de9b,"Konu: Yeni giriş bildirimi
+
+Merhaba Emre,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değlseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-b3bb593be882,DenizBank: 7420 ile biten kartinizla 1.250 TL islem yapildi. Islem size ait degilse kartiizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-e703961f782c,Ziraat Bankası: 9976 ile biten kartınızdan 28.04.2026 tarihinde 750 TL harcama yapılmıştır. Bilginize sunarız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-33c0c250de4c,Turkcell: Internet paketinizin %80'ini kullandiniz. Ek paket almak icin uygulaamizi kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-3ad873631021,"Konu: Yeni giriş bildirimi
+
+Merhaba Emine,
+Hesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > Güvenlik bölümünden şifrenizi değiştirebilirsiniz.",email,hesap_bildirim,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-0c0ec12471fc,Akbank: 2869 ile biten kartınızla 1.500 TL işlem yapıldı. İşlem size ait değilse kartınızın arkasındaki numaradan bizi arayınız.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c4b573851b24,Türk Telekom: İnternet paketinizin %80'ini kullandınız. Ek paket almak için uygulamaızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-c78a8db88107,QNB: 6306 ile biten kartinizla 12.500 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-15503ef95541,TÜRK TELEKOM: İnternet paketinizin %80'ini kullandınız. Ek paket almak için ugulamamızı kullanabilirsiniz.,sms,paket_bilgi,0,1,Yanlış Alarm (FP)
+Linear SVM,oltanom-8656d4144f1d,Enpara: 5182 ile biten kartinizla 3.450 TL islem yapildi. Islem size ait degilse kartinizin arkasindaki numaradan bizi arayiniz.,sms,harcama_bildirimi,0,1,Yanlış Alarm (FP)

@@ -1,0 +1,2 @@
+﻿Model,Accuracy (%),Precision (%),Recall (%),F1-Score (%),TN,FP,FN,TP
+Linear SVM,76.00838135149293,64.16275430359939,100.0,78.16968541468064,631,458,0,820

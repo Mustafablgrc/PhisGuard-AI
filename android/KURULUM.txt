@@ -1,0 +1,24 @@
+PhisGuard AI | Android sunum sürümü
+
+1. ZIP'i çıkarın. Android Studio > Open ile settings.gradle içeren PhisGuardMobil klasörünü açın. Gradle eşitlemesini bekleyin. Gerekirse SDK Manager üzerinden Android SDK Platform 35'i kurun. Emülatör API 37 olabilir. Gradle JDK için 17 veya 21 kullanın.
+
+2. Bilgisayarda Python proje klasöründen iki ayrı terminalde başlatın. Zaten çalışıyorsa tekrar başlatmayın.
+python -m uvicorn src.mobil_api_panel:app --host 127.0.0.1 --port 8000 --no-access-log
+python -m streamlit run src/arayuz_mobil.py --server.address 127.0.0.1
+
+3. Android Studio'da bir telefon emülatörü seçip Run'a basın. Tek emülatör açıkken PowerShell'de şu satırları çalıştırın.
+$adb = "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe"
+& $adb -e reverse tcp:8000 tcp:8000
+
+4. Uygulamadaki bağlantı yazısına dokunun. Ders ve banka örneklerini deneyin. PhisGuard web panelinde Mobil Mesajlar açıkken yeni sonuçlar görünmeli. Her tıklama bir analizdir. Bildirim izni isteğe bağlıdır.
+
+5. Emülatörde bildirim iznini verin, Test SMS’i dinle düğmesine dokunun ve SMS iznini onaylayın. Uygulama görünür kalsın. Aynı PowerShell penceresinde aşağıdaki iki komutu ayrı ayrı deneyin.
+& $adb -e emu sms send 5551234 "PG Mustafa bugun derse geliyor musun?"
+& $adb -e emu sms send 5551234 "PG Banka hesabiniz askiya alinmistir. Hemen bilgilerinizi dogrulayiniz. https://example.com"
+
+Gönderen 5551234 ve başlangıç 'PG ' olmalıdır. Metin modeline PG öneki gönderilmez. Örneklerin tahmini değişebilir. SMS izni verilmezse demo düğmeleri çalışmaya devam eder. Bildirim yalnızca şüpheli tahminde ve izin varsa üretilir. SMS uygulamasının kendi bildiriminden farklıdır.
+
+6. Dinleme sayfa görünmez olunca durur. İşiniz bitince dinlemeyi durdurun. Aynı terminalde yönlendirmeyi kaldırın.
+& $adb -e reverse --remove tcp:8000
+
+Bu sürüm yalnızca yerel geliştirme ve test içindir. SMS izni geniştir, yalnızca test emülatöründe etkinleştirin. Kişisel telefonda manuel örnekler için izin gerekmez. USB ile kendi cihazınızı kullanıyorsanız reverse komutunda -e yerine -d kullanın. Bağlantı kesilirse yönlendirmeyi tekrarlayın. API'yi ağ erişimine açmayın. Uygulama mesaj metinlerini geçmişe yazmaz. Emülatörün SMS uygulaması gelen test mesajlarını tutabilir. Uygulama geçmişi son 20 sonucu ekranda tutar ve etkinlik yeniden oluşturulduğunda sıfırlanır.

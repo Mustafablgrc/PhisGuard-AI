@@ -1,0 +1,4 @@
+﻿Model,Accuracy (%),Precision (%),Recall (%),F1-Score (%),TN,FP,FN,TP
+Linear SVM,100.0,100.0,100.0,100.0,295,0,0,256
+Naive Bayes,99.8185,99.6109,100.0,99.8051,294,1,0,256
+Logistic Regression,99.274,98.4615,100.0,99.2248,291,4,0,256

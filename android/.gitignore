@@ -1,0 +1,37 @@
+# Gradle gecici dosyalari
+.gradle/
+**/build/
+
+# Android Studio ayarlari
+.idea/
+*.iml
+
+# Bilgisayara ozel ayarlar
+local.properties
+
+# Derleme dosyalari
+*.apk
+*.aab
+*.dex
+*.class
+
+# Imzalama anahtarlari
+*.jks
+*.keystore
+keystore.properties
+
+# Gizli bilgiler
+.env
+.env.*
+credentials.json
+token.json
+
+# Gecici dosyalar
+*.log
+*.tmp
+.cxx/
+.externalNativeBuild/
+
+# Isletim sistemi dosyalari
+Thumbs.db
+.DS_Store
