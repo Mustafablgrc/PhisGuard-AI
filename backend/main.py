@@ -1,3 +1,4 @@
+
 import subprocess
 import sys
 from pathlib import Path
@@ -9,8 +10,8 @@ def main():
     # Projenin ana dizinini belirler.
     proje_dizini = Path(__file__).resolve().parent
 
-    # Güncel Streamlit arayüzünün dosya yolu.
-    arayuz = proje_dizini / "src" / "arayuz_v3.py"
+    # Mobil entegrasyonu içeren güncel Streamlit arayüzü.
+    arayuz = proje_dizini / "src" / "arayuz_mobil.py"
 
     # Streamlit uygulamasını mevcut Python ortamında başlatır.
     subprocess.run(
