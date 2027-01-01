@@ -2,6 +2,68 @@
 
 Türkçe dolandırıcılık mesajlarının makine öğrenmesi ve doğal dil işleme yöntemleriyle tespit edilmesini amaçlayan web ve Android destekli bir güvenlik uygulamasıdır.
 
+## Hızlı başlangıç (Windows PowerShell)
+
+Windows'ta Python 3.13.3 ile test edildi. Web arayüzü ve mobil API aynı komutla açılır. Manuel mesaj analizi için Gmail hesabı, Android cihaz veya yeniden model eğitimi gerekmez.
+
+### İlk kurulum
+
+PowerShell'i `main.py` ve `requirements.txt` dosyalarının bulunduğu proje klasöründe açın. İlk kurulumda paketleri indirmek için internet bağlantısı gerekir.
+
+```powershell
+python --version
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m pip check
+python main.py
+```
+
+### Sonraki açılışlar
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+python main.py
+```
+
+PowerShell etkinleştirme betiğini engellerse sanal ortamın Python yorumlayıcısını doğrudan kullanabilirsiniz. Kurulum için `.\.venv\Scripts\python.exe -m pip install -r requirements.txt`, başlatmak için `.\.venv\Scripts\python.exe main.py` çalıştırın.
+
+### İlk analiz
+
+1. Tarayıcı açılmazsa terminaldeki Streamlit adresine gidin. Varsayılan adres [127.0.0.1:8501](http://127.0.0.1:8501).
+2. **Mesaj Analizi** sayfasına gidin. Örnek olarak “Yarın saat üçte kütüphanede buluşalım.” yazın ve analizi başlatın.
+3. Sınıflandırma sonucunu inceleyin. **Mobil Mesajlar** sayfasında API bağlantısını kontrol edin.
+4. Uygulamayı kapatmak için terminalde **Ctrl+C** tuşlarına basın. Tarayıcı sekmesini kapatmak servisleri durdurmaz.
+
+### Başlatma ve sorun giderme
+
+`main.py`, `src/baslat.py` içindeki başlatma fonksiyonunu çağırır. Önce mobil API modeli yükler. Başlatıcı [durum denetiminden](http://127.0.0.1:8000/durum) hazır yanıtı aldıktan sonra Streamlit'i açar.
+
+- **8000 portu kullanımda** uyarısında önceki PhisGuard oturumunu kendi terminalinden kapatıp tekrar deneyin. Uvicorn'u ayrıca çalıştırmayın.
+- **Model yükleme hatası** alırsanız `models/dolandiricilik_modeli.joblib` dosyasının mevcut olduğunu ve kurulumun doğru sanal ortamda tamamlandığını kontrol edin.
+- [API belgeleri](http://127.0.0.1:8000/docs) üzerinden `GET /durum`, `POST /analiz` ve `GET /ozet` uçlarını inceleyebilirsiniz.
+
+### Otomatik testler
+
+Etkin sanal ortamda, proje kökünde çalıştırın.
+
+```powershell
+python -m pytest -v
+```
+
+Windows üzerinde temiz sanal ortamda 67 test geçti. Bu sayı yazılım testlerini ifade eder. Model başarımı aşağıdaki deney sonuçlarında ayrıca değerlendirilmiştir.
+
+### İsteğe bağlı Gmail bağlantısı
+
+Gmail taraması için kullanıcı kendi Google Cloud projesini ve test hesabını kullanabilir. [Google Gmail API Python kılavuzu](https://developers.google.com/workspace/gmail/api/quickstart/python) üzerinden API ve istemci ayarlarını yapın.
+
+1. Google Cloud projenizde Gmail API'yi etkinleştirin. Google Auth Platform'da izin ekranını yapılandırın. Harici kullanıcılarla test modundaysanız kullanacağınız hesabı test kullanıcılarına ekleyin.
+2. **Clients → Create Client → Desktop app** seçeneğiyle OAuth istemcisi oluşturun. İndirilen JSON dosyasını proje kökünde oluşturacağınız `config` klasörüne `credentials.json` adıyla kaydedin.
+3. Uygulamada **E-posta Analizi** sayfasından taramayı başlatın. Tarayıcıda izinleri inceleyip seçtiğiniz hesap için salt okunur Gmail erişimini onaylayın.
+4. Bağlantı sorunu yaşarsanız etkin sanal ortamda `python -m src.gmail` ile yetkilendirmeyi kontrol edin.
+
+Oturum belirteci Windows'ta `%LOCALAPPDATA%\PhisGuardAI\token.json` dosyasında saklanır. Bu dosyayı ve OAuth istemci dosyasını Git'e veya paylaşılan ZIP arşivlerine eklemeyin.
+
 ## Projenin Amacı
 
 SMS ve e-posta yoluyla gerçekleştirilen dolandırıcılık girişimlerini analiz etmek, şüpheli mesajları belirlemek ve kullanıcıları potansiyel güvenlik risklerine karşı uyarmaktır.
@@ -125,55 +187,6 @@ Android uygulaması HTTP üzerinden Python API sunucusuna bağlanır. Mesajlar b
 
 Web arayüzü de Python tabanlı analiz altyapısını kullanır.
 
-## Kurulum
-
-Python sanal ortamının oluşturulması:
-
-```powershell
-python -m venv .venv
-```
-
-Sanal ortamın etkinleştirilmesi:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-Gerekli kütüphanelerin yüklenmesi:
-
-```powershell
-pip install -r requirements.txt
-```
-
-## Web Uygulamasının Başlatılması
-
-```powershell
-python main.py
-```
-
-## Mobil API Sunucusunun Başlatılması
-
-Yerel bilgisayarda çalıştırmak için:
-
-```powershell
-python -m uvicorn src.mobil_api_panel:app --host 127.0.0.1 --port 8000 --no-access-log
-```
-
-API dokümantasyonu:
-
-`http://127.0.0.1:8000/docs`
-
-API uç noktaları:
-
-- GET /durum
-- POST /analiz
-
-## Mobil Kontrol Paneli
-
-```powershell
-python -m streamlit run src/arayuz_mobil.py --server.address 127.0.0.1
-```
-
 ## Android Uygulaması
 
 Android uygulaması Java ile geliştirilmiştir.
@@ -189,13 +202,13 @@ Uygulama aşağıdaki işlevleri desteklemektedir:
 
 Android emülatöründe ve fiziksel Android cihazda bağlantı ve analiz testleri gerçekleştirilmiştir.
 
-Fiziksel cihaz bağlantısında bilgisayarın yerel IP adresine uygun yapılandırma gereklidir.
+Varsayılan API yalnızca bilgisayarın 127.0.0.1 adresini dinler. Fiziksel telefonun bu servise ulaşması için ayrıca bağlantı yapılandırması gerekir. Bilgisayarın yerel ağ IP adresini telefona yazmak tek başına yeterli değildir.
 
 ## Proje Dizin Yapısı
 
 ```text
 mbu1-proje/
-├── config/
+├── config/           # İsteğe bağlı, yerel Gmail ayarları
 ├── data/
 ├── models/
 │   ├── dolandiricilik_modeli.joblib
@@ -238,7 +251,7 @@ PhisGuard AI, doğal dil işleme ve makine öğrenmesi yöntemlerini web ve mobi
 
 ## Geliştirici
 
-Mustafa Bulğurcu  232523065
+Mustafa Bulğurcu
 
 Bilgisayar Mühendisliği
 
