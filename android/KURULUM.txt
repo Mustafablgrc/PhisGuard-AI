@@ -1,24 +1,77 @@
-PhisGuard AI | Android sunum sürümü
+PhisGuard AI | Android 1.0-demo
+Windows PowerShell ile kurulum ve yerel test
 
-1. ZIP'i çıkarın. Android Studio > Open ile settings.gradle içeren PhisGuardMobil klasörünü açın. Gradle eşitlemesini bekleyin. Gerekirse SDK Manager üzerinden Android SDK Platform 35'i kurun. Emülatör API 37 olabilir. Gradle JDK için 17 veya 21 kullanın.
+Bu uygulama analiz için bilgisayardaki Python servisini kullanır. APK tek başına mesaj sınıflandırmaz. Manuel örnekleri denemek için Gmail hesabı veya SMS izni gerekmez.
 
-2. Bilgisayarda Python proje klasöründen iki ayrı terminalde başlatın. Zaten çalışıyorsa tekrar başlatmayın.
-python -m uvicorn src.mobil_api_panel:app --host 127.0.0.1 --port 8000 --no-access-log
-python -m streamlit run src/arayuz_mobil.py --server.address 127.0.0.1
+1. Bilgisayarda analiz servisini başlatın
 
-3. Android Studio'da bir telefon emülatörü seçip Run'a basın. Tek emülatör açıkken PowerShell'de şu satırları çalıştırın.
+Depoyu indirdiyseniz ZIP'i çıkarın. Ana klasörde android ve backend klasörlerini birlikte görmelisiniz. İlk kullanımda ana README.md dosyasındaki Python kurulumunu tamamlayın. Uygulama zaten çalışıyorsa doğrudan 2. adıma geçin.
+
+Sonraki açılışlarda ana klasörde PowerShell açıp çalıştırın.
+
+Set-Location .\backend
+.\.venv\Scripts\Activate.ps1
+python main.py
+
+Bu komut mobil API'yi ve Streamlit arayüzünü birlikte başlatır. Terminal açık kalsın. Tarayıcıda http://127.0.0.1:8000/durum adresinde {"durum":"hazir"} yanıtını kontrol edin. Web panelinin varsayılan adresi http://127.0.0.1:8501 şeklindedir.
+
+2. Android uygulamasını açın
+
+Android Studio'da File > Open ile deponun içindeki android klasörünü seçin. Bu klasör settings.gradle dosyasını içerir. Gradle eşitlemesini bekleyin. Proje Java 17 ve Android SDK Platform 35 kullanır. Gerekirse SDK Manager'da Platform 35 ve Android SDK Platform-Tools bileşenlerini kurun. Gradle JDK için önce JDK 17'yi deneyin. Uygulama en az API 26 gerektirir.
+
+Tek bir Android emülatörü başlatın. Android Studio'da bu cihazı seçip Run'a basın. Hazır bir test APK'sı kuruluysa doğrudan bağlantı adımına geçin.
+
+3. Cihazı yerel API'ye bağlayın
+
+Python servislerinin çalıştığı terminali açık bırakın. ADB komutları için ayrı bir PowerShell penceresi açın. SDK farklı bir konumdaysa aşağıdaki yolu düzeltin.
+
 $adb = "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe"
+& $adb devices
+
+Listede hedef cihazın durumu "device" olmalıdır. Seçtiğiniz cihaza uygun tek komutu çalıştırın.
+
+Emülatör için
 & $adb -e reverse tcp:8000 tcp:8000
 
-4. Uygulamadaki bağlantı yazısına dokunun. Ders ve banka örneklerini deneyin. PhisGuard web panelinde Mobil Mesajlar açıkken yeni sonuçlar görünmeli. Her tıklama bir analizdir. Bildirim izni isteğe bağlıdır.
+USB ile bağlı kendi test telefonunuz için
+& $adb -d reverse tcp:8000 tcp:8000
 
-5. Emülatörde bildirim iznini verin, Test SMS’i dinle düğmesine dokunun ve SMS iznini onaylayın. Uygulama görünür kalsın. Aynı PowerShell penceresinde aşağıdaki iki komutu ayrı ayrı deneyin.
+Fiziksel telefonda USB hata ayıklama iznini yalnızca güvendiğiniz bilgisayara verin. Bağlantı kesilirse yönlendirmeyi yeniden kurun. API'yi yerel ağa açmanız gerekmez.
+
+4. İlk analizi doğrulayın
+
+Uygulamadaki bağlantı yazısına dokunun. Web arayüzünde Mobil Mesajlar sayfasını açın. Telefonda ders ve banka örneklerini sırayla deneyin. Her dokunuş bir analiz başlatır. Yeni sonuçların web panelinde göründüğünü kontrol edin. Modelin tahmini örneğe göre değişebilir.
+
+5. İsteğe bağlı SMS denemesi | Yalnızca test emülatörü
+
+Kişisel telefonda bu adımı atlayın. SMS izni geniş kapsamlıdır. Emülatörde Test SMS’i dinle düğmesine dokunun, SMS iznini onaylayın ve uygulamayı görünür tutun. Bildirim izni isteğe bağlıdır. ADB penceresinde komutları ayrı ayrı çalıştırın.
+
 & $adb -e emu sms send 5551234 "PG Mustafa bugun derse geliyor musun?"
 & $adb -e emu sms send 5551234 "PG Banka hesabiniz askiya alinmistir. Hemen bilgilerinizi dogrulayiniz. https://example.com"
 
-Gönderen 5551234 ve başlangıç 'PG ' olmalıdır. Metin modeline PG öneki gönderilmez. Örneklerin tahmini değişebilir. SMS izni verilmezse demo düğmeleri çalışmaya devam eder. Bildirim yalnızca şüpheli tahminde ve izin varsa üretilir. SMS uygulamasının kendi bildiriminden farklıdır.
+Test filtresi 5551234 numarasını ve "PG " önekini bekler. Önek modele gönderilmez. Uygulama yalnızca şüpheli tahminlerde ve bildirim izni varsa bildirim gösterir. Emülatörün SMS uygulaması ayrıca bildirim gösterebilir ve test mesajlarını saklayabilir. PhisGuard geçmişinde mesaj metni tutulmaz. Son 20 sonuç ekranda gösterilir ve etkinlik yeniden oluşturulunca sıfırlanır.
 
-6. Dinleme sayfa görünmez olunca durur. İşiniz bitince dinlemeyi durdurun. Aynı terminalde yönlendirmeyi kaldırın.
+6. Testi bitirin
+
+Dinlemeyi durdurun. Uygulama görünmez olduğunda da dinleme durur. Kullandığınız cihaz için yönlendirmeyi kaldırın.
+
+Emülatör için
 & $adb -e reverse --remove tcp:8000
 
-Bu sürüm yalnızca yerel geliştirme ve test içindir. SMS izni geniştir, yalnızca test emülatöründe etkinleştirin. Kişisel telefonda manuel örnekler için izin gerekmez. USB ile kendi cihazınızı kullanıyorsanız reverse komutunda -e yerine -d kullanın. Bağlantı kesilirse yönlendirmeyi tekrarlayın. API'yi ağ erişimine açmayın. Uygulama mesaj metinlerini geçmişe yazmaz. Emülatörün SMS uygulaması gelen test mesajlarını tutabilir. Uygulama geçmişi son 20 sonucu ekranda tutar ve etkinlik yeniden oluşturulduğunda sıfırlanır.
+USB ile bağlı telefon için
+& $adb -d reverse --remove tcp:8000
+
+Python terminalinde Ctrl+C ile iki servisi kapatın.
+
+7. İsteğe bağlı test APK'sı oluşturma
+
+Android Studio'da Gradle eşitlemesi tamamlandıktan sonra deponun ana klasöründe yeni bir PowerShell açın. Java ve Android SDK'nın bu terminalden erişilebilir olması gerekir.
+
+Set-Location .\android
+.\gradlew.bat :app:assembleDebug
+
+BUILD SUCCESSFUL çıktısından sonra android klasörüne göre APK yolunu doğrulayın.
+
+Get-Item .\app\build\outputs\apk\debug\app-debug.apk
+
+Bu dosya yerel test için oluşturulan debug APK'sıdır. Uygulamayı çalıştırırken 1. ve 3. adımlardaki servis ve bağlantı gereklidir.
